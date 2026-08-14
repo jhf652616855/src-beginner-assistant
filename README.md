@@ -1,4 +1,4 @@
-# SRC 合规护航新手启动器（Authorized SRC Workflow）
+# SRC 新手助手（Authorized SRC Workflow）
 
 一个面向纯小白的本地开源工具：帮你管理「授权范围内」的 SRC 目标，每天自动发现新资产，并对新资产做只读的表面体检。
 
