@@ -1,4 +1,4 @@
 interface:
-  display_name: "合规SRC工作流"
+  display_name: "SRC 合规护航新手启动器"
   short_description: "辅助补天等SRC平台的合规漏洞挖掘与漏洞报告提交工作流"
   default_prompt: "帮我按合规流程完成第一个漏洞提交"
